@@ -1,4 +1,4 @@
-The following diagram shows the Technical Reports, how they link into the prov namespace, and how the prov namespace composes the six OWL definitions provided for each Technical Report. Clicking the image will get you to a [PDF version](https://raw.github.com/timrdf/prov-wg/master/namespace/doc/prov-ns.pdf).
+The following diagram shows the W3C PROVenance Working Group's Technical Reports, how they link into the prov namespace, and how the prov namespace composes the six OWL definitions provided for each Technical Report. Clicking the image will get you to a [PDF version](https://raw.github.com/timrdf/prov-wg/master/namespace/doc/prov-ns.pdf).
 
 <a href="https://raw.github.com/timrdf/prov-wg/master/namespace/doc/prov-ns.pdf">
 <img src="https://raw.github.com/timrdf/prov-wg/master/namespace/doc/prov-ns.png" 
