@@ -4,5 +4,5 @@
 <a href="https://raw.github.com/timrdf/prov-wg/master/namespace/doc/prov-ns.pdf">
 <img src="https://raw.github.com/timrdf/prov-wg/master/namespace/doc/prov-ns.png" 
      alt="diagram of W3C PROV-WG Technical Reports and links into the namespace"
-     width="800"/>
+     width="900"/>
 </a>
