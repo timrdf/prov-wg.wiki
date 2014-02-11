@@ -4,4 +4,4 @@ __Highlights from the original wiki:__
 * [My user page](http://www.w3.org/2011/prov/wiki/User:Tlebo) highlights some of the wiki pages on the original wiki.
 
 __New on this wiki:__
-* [[namespace map]] provides an overview of the Technical Report documents, how they refer into the PROV namespace,  and how the OWL terms are organized within six ontologies.
+* [[namespace map]] provides an overview of the Technical Report documents, how they refer into the PROV namespace,  and how the OWL terms are organized within six ontologies and one namespace.
