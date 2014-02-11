@@ -1,1 +1,1 @@
-This wiki is a pseudo-extension to http://www.w3.org/2011/prov/wiki, which has been frozen because the working group has finished.
+This wiki is a pseudo-extension to http://www.w3.org/2011/prov/wiki, which has been frozen by W3C once the working group disbanded.
