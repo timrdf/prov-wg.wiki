@@ -8,6 +8,6 @@ How to change http://www.w3.org/2011/prov/errata.html:
 
 * `git clone git@github.com:timrdf/prov-wg.git`
 * `cd prov-wg`
-* Edit [errata.html](https://github.com/timrdf/prov-wg/blob/master/errata.html)
+* Edit [errata.html](https://github.com/timrdf/prov-wg/blob/master/errata.html) (e.g. [like this](https://github.com/timrdf/prov-wg/commit/52683ab01c1900efc0053405f08986c46e531bf1))
 * `git add errata.html`
 * `git commit -m 'erratum entry addressing #2'` (where `#2` is the issue number in [here])
