@@ -7,4 +7,7 @@ If enough errata justify it then, at some point, a short lived WG may be created
 How to change http://www.w3.org/2011/prov/errata.html:
 
 * `git clone git@github.com:timrdf/prov-wg.git`
-* Edit [prov-wg/errata.html](https://github.com/timrdf/prov-wg/blob/master/errata.html)
+* `cd prov-wg`
+* Edit [errata.html](https://github.com/timrdf/prov-wg/blob/master/errata.html)
+* `git add errata.html`
+* `git commit -m 'erratum entry addressing #2'` (where `#2` is the issue number in [here])
