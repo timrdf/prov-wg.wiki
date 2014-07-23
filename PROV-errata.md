@@ -3,3 +3,8 @@ The official errata document is at http://www.w3.org/2011/prov/errata.html
 Our copy is at https://github.com/timrdf/prov-lodspeakr/blob/master/static/errata.html, which we send to Ivan to publish to the official location.
 
 If enough errata justify it then, at some point, a short lived WG may be created to issue a revised version of the Recs, but that is of course not at this moment.
+
+How to change http://www.w3.org/2011/prov/errata.html:
+
+* `git clone git@github.com:timrdf/prov-wg.git`
+* Edit [prov-wg/errata.html](https://github.com/timrdf/prov-wg/blob/master/errata.html)
