@@ -8,7 +8,9 @@ This page describes how we analyzed the messages on http://lists.w3.org/Archives
 
 ### Let's get to it!
 
-We use a few SADI services that live [in DataFAQs](https://github.com/timrdf/DataFAQs/tree/master/services/sadi/faqt/discuss/via-hypermail).
+We use a few SADI services that live [in DataFAQs](https://github.com/timrdf/DataFAQs/tree/master/services/sadi/faqt/discuss/via-hypermail), described below:
+* [groups.py](https://github.com/timrdf/prov-wg/wiki/public-prov-wg-mailing-list#groupspy)
+* [per-group.py](https://github.com/timrdf/prov-wg/wiki/public-prov-wg-mailing-list#per-grouppy)
 
 #### [groups.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/discuss/via-hypermail/groups.py)
 
