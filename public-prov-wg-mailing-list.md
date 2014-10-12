@@ -1,7 +1,7 @@
 ### What we will cover
 
 This page describes how we analyzed the messages on http://lists.w3.org/Archives/Public/public-prov-wg/.
-The same approach can be applied to any of the [W3C email lists](http://lists.w3.org), but please don't do them all..
+The same approach can be applied to any of the [W3C email lists](http://lists.w3.org), but please don't do them all...
 
 ### Let's get to it!
 
