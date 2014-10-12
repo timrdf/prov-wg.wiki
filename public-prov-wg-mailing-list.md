@@ -84,7 +84,7 @@ Takes a list's monthly listing:
     sioc:num_items 11 .
 ```
 
-and gives a list of emails, their authors, and date.
+and gives a list of emails, their authors, and date:
 
 ```
 @prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#> .
