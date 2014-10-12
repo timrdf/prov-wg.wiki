@@ -9,3 +9,31 @@ This page describes how we analyzed the messages on http://lists.w3.org/Archives
 ### Let's get to it!
 
 We use a few SADI services that live [in DataFAQs](https://github.com/timrdf/DataFAQs/tree/master/services/sadi/faqt/discuss/via-hypermail).
+
+#### groups.py
+
+Takes a sioc:Site:
+
+```
+@prefix sioc: <http://rdfs.org/sioc/ns#> .
+
+<http://lists.w3.org/> a sioc:Site .
+```
+
+Returns the list of its sioc:Spaces:
+
+```
+@prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix sioc: <http://rdfs.org/sioc/ns#> .
+
+<http://lists.w3.org/>
+    dcterms:hasPart
+        <http://lists.w3.org/Archives/Public/copras-public>,
+        <http://lists.w3.org/Archives/Public/html-future>,
+...
+<http://lists.w3.org/Archives/Public/copras-public> a sioc:Space ;
+    dcterms:identifier "copras-public" .
+<http://lists.w3.org/Archives/Public/html-future> a sioc:Space ;
+    dcterms:identifier "html-future" .
+```
