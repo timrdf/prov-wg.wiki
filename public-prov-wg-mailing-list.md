@@ -11,6 +11,8 @@ We use a few SADI services that live [in DataFAQs](https://github.com/timrdf/Dat
 * [per-month.py](https://github.com/timrdf/prov-wg/wiki/public-prov-wg-mailing-list#per-monthpy)
 * [message.py](https://github.com/timrdf/prov-wg/wiki/public-prov-wg-mailing-list#messagepy)
 
+Each service accepts the output of the previous.
+
 #### [groups.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/discuss/via-hypermail/groups.py)
 
 Takes a sioc:Site:
