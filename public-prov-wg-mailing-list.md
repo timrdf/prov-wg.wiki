@@ -9,7 +9,7 @@ We use a few SADI services that live [in DataFAQs](https://github.com/timrdf/Dat
 * (a sioc:Site) ==[groups.py](https://github.com/timrdf/prov-wg/wiki/public-prov-wg-mailing-list#groupspy)==> (a sioc:Space) 
     * ==[per-group.py](https://github.com/timrdf/prov-wg/wiki/public-prov-wg-mailing-list#per-grouppy)==> (a sioc:Container with sioc:num_items)
     * ==[per-month.py](https://github.com/timrdf/prov-wg/wiki/public-prov-wg-mailing-list#per-monthpy)==> (a sioc:Item with dcterms:author and dcterms:date)
-    * ==[message.py](https://github.com/timrdf/prov-wg/wiki/public-prov-wg-mailing-list#messagepy)==> (a sioc:Item with ordering info sioc:has_reply, sioc:next_by_date)
+    * ==[message.py](https://github.com/timrdf/prov-wg/wiki/public-prov-wg-mailing-list#messagepy)==> (a sioc:Item with sioc:has_reply, sioc:next_by_date)
 
 #### [groups.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/discuss/via-hypermail/groups.py)
 
