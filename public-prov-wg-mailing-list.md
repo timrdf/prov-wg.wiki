@@ -8,4 +8,4 @@ This page describes how we analyzed the messages on http://lists.w3.org/Archives
 
 ### Let's get to it!
 
-We use a few SADI services that live [in https://github.com/timrdf/DataFAQs/tree/master/services/sadi/faqt/discuss/via-hypermail](DataFAQs).
+We use a few SADI services that live [in DataFAQs](https://github.com/timrdf/DataFAQs/tree/master/services/sadi/faqt/discuss/via-hypermail).
