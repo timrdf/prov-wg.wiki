@@ -103,3 +103,39 @@ and gives a list of emails, their authors, and date:
     dcterms:identifier "msg1" ;
     sioc:has_container <http://lists.w3.org/Archives/Public/public-prov-wg/2013Jun> .
 ```
+
+### [message.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/discuss/via-hypermail/message.py)
+
+Takes an email:
+
+```
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix sioc: <http://rdfs.org/sioc/ns#> .
+
+<http://lists.w3.org/Archives/Public/public-prov-wg/2013Jun/0000> a sioc:Item ;
+    dcterms:author "Paul Groth" ;
+    dcterms:date "Tuesday,  4 June 2013" ;
+    dcterms:identifier "msg0" ;
+    sioc:has_container <http://lists.w3.org/Archives/Public/public-prov-wg/2013Jun> .
+```
+
+and gives more of its details:
+
+```
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix lists: <http://lists.w3.org/#> .
+@prefix sioc: <http://rdfs.org/sioc/ns#> .
+
+<http://lists.w3.org/Archives/Public/public-prov-wg/2013Jun/0000> a datafaqs:Satisfactory,
+        sioc:Item ;
+    lists:maybe_reply <http://lists.w3.org/Archives/Public/public-prov-wg/2013Jun/0002> ;
+    lists:next_in_thread <http://lists.w3.org/Archives/Public/public-prov-wg/2013Jun/0001> ;
+    dcterms:date "Tue, 4 Jun 2013 22:12:52 +0200" ;
+    dcterms:identifier "CAJCyKRpoYWTU_PGh7w1KJgp5nFe5f0+7Y+98f+DEgBmWVcH4cg&#64;mail.gmail.com" ;
+    sioc:has_reply <http://lists.w3.org/Archives/Public/public-prov-wg/2013Jun/0001> ;
+    sioc:next_by_date <http://lists.w3.org/Archives/Public/public-prov-wg/2013Jun/0001> .
+
+<http://lists.w3.org/Archives/Public/public-prov-wg/2013Jun/0002> a sioc:Item .
+
+<http://lists.w3.org/Archives/Public/public-prov-wg/2013Jun/0001> a sioc:Item .
+```
