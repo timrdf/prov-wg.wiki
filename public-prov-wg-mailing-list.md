@@ -10,7 +10,7 @@ This page describes how we analyzed the messages on http://lists.w3.org/Archives
 
 We use a few SADI services that live [in DataFAQs](https://github.com/timrdf/DataFAQs/tree/master/services/sadi/faqt/discuss/via-hypermail).
 
-#### groups.py
+#### [groups.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/discuss/via-hypermail/groups.py)
 
 Takes a sioc:Site:
 
