@@ -69,3 +69,37 @@ and gives the number of emails in each month:
     sioc:has_space <http://lists.w3.org/Archives/Public/public-prov-wg> ;
     sioc:num_items 266 .
 ```
+
+### [per-month.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/discuss/via-hypermail/per-month.py)
+
+Takes a list's monthly listing:
+
+```
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix sioc: <http://rdfs.org/sioc/ns#> .
+
+<http://lists.w3.org/Archives/Public/public-prov-wg/2013Jun> a sioc:Container ;
+    dcterms:date "June 2013" ;
+    sioc:has_space <http://lists.w3.org/Archives/Public/public-prov-wg> ;
+    sioc:num_items 11 .
+```
+
+and gives a list of emails, their authors, and date.
+
+```
+@prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix sioc: <http://rdfs.org/sioc/ns#> .
+
+<http://lists.w3.org/Archives/Public/public-prov-wg/2013Jun/0000> a sioc:Item ;
+    dcterms:author "Paul Groth" ;
+    dcterms:date "Tuesday,  4 June 2013" ;
+    dcterms:identifier "msg0" ;
+    sioc:has_container <http://lists.w3.org/Archives/Public/public-prov-wg/2013Jun> .
+
+<http://lists.w3.org/Archives/Public/public-prov-wg/2013Jun/0001> a sioc:Item ;
+    dcterms:author "Ivan Herman" ;
+    dcterms:date "Wednesday,  5 June 2013" ;
+    dcterms:identifier "msg1" ;
+    sioc:has_container <http://lists.w3.org/Archives/Public/public-prov-wg/2013Jun> .
+```
