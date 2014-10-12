@@ -16,14 +16,12 @@ Takes a sioc:Site:
 
 ```
 @prefix sioc: <http://rdfs.org/sioc/ns#> .
-
 <http://lists.w3.org/> a sioc:Site .
 ```
 
 Returns the list of its sioc:Spaces:
 
 ```
-@prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix sioc: <http://rdfs.org/sioc/ns#> .
 
@@ -32,8 +30,10 @@ Returns the list of its sioc:Spaces:
         <http://lists.w3.org/Archives/Public/copras-public>,
         <http://lists.w3.org/Archives/Public/html-future>,
 ...
+
 <http://lists.w3.org/Archives/Public/copras-public> a sioc:Space ;
     dcterms:identifier "copras-public" .
+
 <http://lists.w3.org/Archives/Public/html-future> a sioc:Space ;
     dcterms:identifier "html-future" .
 ```
