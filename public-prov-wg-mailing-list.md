@@ -48,7 +48,7 @@ Takes the main page of a list:
 <http://lists.w3.org/Archives/Public/public-prov-wg> a sioc:Space .
 ```
 
-and gives
+and gives the number of emails in each month:
 
 ```
 @prefix dcterms: <http://purl.org/dc/terms/> .
