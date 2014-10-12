@@ -6,8 +6,8 @@ The same approach can be applied to any of the [W3C email lists](http://lists.w3
 ### Let's get to it!
 
 We use a few SADI services that live [in DataFAQs](https://github.com/timrdf/DataFAQs/tree/master/services/sadi/faqt/discuss/via-hypermail), described below. Each service accepts the output of the previous.
-* (a sioc:Site) --[groups.py](https://github.com/timrdf/prov-wg/wiki/public-prov-wg-mailing-list#groupspy)--> (a sioc:Space) 
-    * --[per-group.py](https://github.com/timrdf/prov-wg/wiki/public-prov-wg-mailing-list#per-grouppy)--> (a sioc:Container with sioc:num_items) --[per-month.py](https://github.com/timrdf/prov-wg/wiki/public-prov-wg-mailing-list#per-monthpy)--> (a ) --[message.py](https://github.com/timrdf/prov-wg/wiki/public-prov-wg-mailing-list#messagepy)--> (a )
+* (a sioc:Site) ==[groups.py](https://github.com/timrdf/prov-wg/wiki/public-prov-wg-mailing-list#groupspy)==> (a sioc:Space) 
+    * ==[per-group.py](https://github.com/timrdf/prov-wg/wiki/public-prov-wg-mailing-list#per-grouppy)==> (a sioc:Container with sioc:num_items) --[per-month.py](https://github.com/timrdf/prov-wg/wiki/public-prov-wg-mailing-list#per-monthpy)--> (a ) --[message.py](https://github.com/timrdf/prov-wg/wiki/public-prov-wg-mailing-list#messagepy)--> (a )
 
 #### [groups.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/discuss/via-hypermail/groups.py)
 
