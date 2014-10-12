@@ -19,7 +19,7 @@ Takes a sioc:Site:
 <http://lists.w3.org/> a sioc:Site .
 ```
 
-Returns the list of its sioc:Spaces:
+and returns the list of its sioc:Spaces:
 
 ```
 @prefix dcterms: <http://purl.org/dc/terms/> .
