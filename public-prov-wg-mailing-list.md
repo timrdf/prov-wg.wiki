@@ -3,7 +3,7 @@
 This page describes how we analyzed the messages on http://lists.w3.org/Archives/Public/public-prov-wg/.
 The same approach can be applied to any of the [W3C email lists](http://lists.w3.org), but please don't do them all...
 
-Unfortunately, using the approach is inefficient when re-interpreting the source into slightly different output RDF models. This can be avoided by just [wget'ing](https://github.com/timrdf/csv2rdf4lod-automation/wiki/wget) once, grabbing small update deltas, and then re-interpret offline.
+Unfortunately, using the approach is inefficient when re-interpreting the source into slightly different output RDF models. This can be avoided by just [wget'ing](https://github.com/timrdf/csv2rdf4lod-automation/wiki/wget) once, grabbing small update deltas, and then re-interpret offline to tweak the modeling.
 
 ### Let's get to it!
 
