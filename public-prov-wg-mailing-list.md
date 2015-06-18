@@ -3,6 +3,8 @@
 This page describes how we analyzed the messages on http://lists.w3.org/Archives/Public/public-prov-wg/.
 The same approach can be applied to any of the [W3C email lists](http://lists.w3.org), but please don't do them all...
 
+Unfortunately, using the approach is inefficient when re-interpreting the source into slightly different output RDF models. This can be avoided by just [wget'ing](https://github.com/timrdf/csv2rdf4lod-automation/wiki/wget) once, grabbing small update deltas, and then re-interpret offline.
+
 ### Let's get to it!
 
 We use a few SADI services that live [in DataFAQs](https://github.com/timrdf/DataFAQs/tree/master/services/sadi/faqt/discuss/via-hypermail), which we describe below. Each service accepts the output of the previous.
