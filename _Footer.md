@@ -1,1 +1,3 @@
 This wiki is a pseudo-extension to http://www.w3.org/2011/prov/wiki, which has been frozen by W3C since the working group disbanded. Note that the prov-wg agreed to move to https://www.w3.org/2001/sw/wiki/PROV for post-activity material.
+
+[prov-wg](https://github.com/timrdf/prov-wg) is a pseudo-extension to https://dvcs.w3.org/hg/prov, which has been frozen by W3C since the working group disbanded.
