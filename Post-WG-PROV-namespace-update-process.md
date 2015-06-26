@@ -5,3 +5,7 @@ After the WG disbanded, the repository was frozen. This requires an analogous wo
 #### Establishing the authoritative baseline
 
 We need to make sure that any changes that we propose are minimal. This is easiest to verify by diff'ing the current representations served by W3C to those that we propose to replace them.
+
+#### How the aggregate OWL file is generated
+
+[namespace/prov.owl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov.owl) is the "header" of what will be concatenated.
