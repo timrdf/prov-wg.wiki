@@ -9,5 +9,5 @@ __Highlights from the original wiki:__
 * [Notes](http://www.w3.org/2011/prov/wiki/PIL_OWL_Ontology#Steps_taken_for_REC) for steps taken during the W3C TR publication process.
 
 __New on this wiki:__
-* [[namespace map]] provides an overview of the Technical Report documents, how they refer into the PROV namespace,  and how the OWL terms are organized within six ontologies and one namespace.
+* [[Namespace map]] provides an overview of the Technical Report documents, how they refer into the PROV namespace,  and how the OWL terms are organized within six ontologies and one namespace.
 * [[Post WG PROV namespace update process]] enumerates the steps used to compile a new aggregate OWL for the full PROV namespace, so that W3C can publish it.
