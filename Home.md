@@ -10,4 +10,4 @@ __Highlights from the original wiki:__
 
 __New on this wiki:__
 * [[namespace map]] provides an overview of the Technical Report documents, how they refer into the PROV namespace,  and how the OWL terms are organized within six ontologies and one namespace.
-* [[Post WG PROV namespace update process]] enumerates the steps used to compile a new aggregate OWL for the full PROV namespace, so that it can be published to W3C's /ns.
+* [[Post WG PROV namespace update process]] enumerates the steps used to compile a new aggregate OWL for the full PROV namespace, so that W3C can publish it.
