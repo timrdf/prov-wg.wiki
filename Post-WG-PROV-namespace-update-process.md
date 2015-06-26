@@ -16,4 +16,26 @@ We need to make sure that any changes that we propose are minimal. This is easie
 
 #### Verifying and communicating the minimal change(s)
 
-[namespace/bin/test-w3org.sh](https://github.com/timrdf/prov-wg/blob/master/namespace/bin/test-w3org.sh) was used during 20130430.
+[namespace/bin/test-w3org.sh](https://github.com/timrdf/prov-wg/blob/master/namespace/bin/test-w3org.sh) was used during 20130430. It's latest run (Jun 2015) has some undesirable results:
+
+```
+bash-3.2$ bin/test-w3org.sh 
+pass: text/turtle          from http://www.w3.org/ns/prov matches releases/prov-20130430/prov.ttl
+pass: application/rdf+xml  from http://www.w3.org/ns/prov matches releases/prov-20130430/prov.owl
+pass: application/xml      from http://www.w3.org/ns/prov matches prov.xsd
+
+FAIL: text/turtle          from http://www.w3.org/ns/prov-o does not match prov-o.ttl (diff prov-o.ttl test/prov-o.ttl)
+FAIL: application/rdf+xml  from http://www.w3.org/ns/prov-o does not match prov-o.owl (diff prov-o.owl test/prov-o.rdf)
+
+pass: text/turtle          from http://www.w3.org/ns/prov-o-inverses matches prov-o-inverses.ttl
+pass: application/rdf+xml  from http://www.w3.org/ns/prov-o-inverses matches prov-o-inverses.owl
+
+FAIL: text/turtle          from http://www.w3.org/ns/prov-links does not match prov-links.ttl (diff prov-links.ttl test/prov-links.ttl)
+pass: application/rdf+xml  from http://www.w3.org/ns/prov-links matches prov-links.owl
+pass: application/xml      from http://www.w3.org/ns/prov-links matches prov-links.xsd
+
+diff: ../provenance/prov-o.ttl: No such file or directory
+pass: text/turtle          from http://www.w3.org/2011/prov/provenance/prov-o matches ../provenance/prov-o.ttl
+diff: ../provenance/prov-o.rdf: No such file or directory
+pass: application/rdf+xml  from http://www.w3.org/2011/prov/provenance/prov-o matches ../provenance/prov-o.rdf
+```
