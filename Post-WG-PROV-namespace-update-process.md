@@ -9,3 +9,5 @@ We need to make sure that any changes that we propose are minimal. This is easie
 #### How the aggregate OWL file is generated
 
 [namespace/prov.owl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov.owl) is the "header" of what will be concatenated.
+
+[prov-ns.sh](https://github.com/timrdf/prov-wg/blob/master/namespace/bin/prov-ns.sh#L36) invokes [prov-ns.xsl](https://github.com/timrdf/prov-wg/blob/master/namespace/bin/prov-ns.xsl#L48) to insert each component ontology right at the end of [namespace/prov.owl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov.owl#L36).
