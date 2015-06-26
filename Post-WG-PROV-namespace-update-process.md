@@ -1,0 +1,3 @@
+[Steps taken for REC](http://www.w3.org/2011/prov/wiki/PIL_OWL_Ontology#Steps_taken_for_REC) outlines the steps used to publish the TR/OWL during the WG, which could use the [W3C mercurial repo](https://dvcs.w3.org/hg/prov).
+
+After the WG disbanded, the repository was frozen. This requires an analogous workflow to make any updates to the PROV namespace documents. This page describes that newer process, developed after the WG and without access to their repository.
