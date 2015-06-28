@@ -1,4 +1,4 @@
-This wiki is a pseudo-extension to http://www.w3.org/2011/prov/wiki, which has been frozen by W3C since the working group disbanded. Note that the prov-wg agreed to move to https://www.w3.org/2001/sw/wiki/PROV for post-activity material.
+This wiki is a pseudo-extension to http://www.w3.org/2011/prov/wiki, which has been frozen by W3C since the working group disbanded. Note that the prov-wg agreed to move to https://www.w3.org/2001/sw/wiki/PROV for post-activity documentation.
 
 This GitHub repository is maintained to coordinate and document the [[PROV errata]] and any changes to the non-normative OWL definitions.
 
