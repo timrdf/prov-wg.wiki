@@ -20,6 +20,7 @@ We need to make sure that any changes that we propose are minimal. This is easie
 
 * [prov-o-inverses.owl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-o-inverses.owl) is derived from [prov-o-inverses.ttl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-o-inverses.ttl) (as indicated by [prov-o-inverses.owl.prov](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-o-inverses.owl.prov)).
 
+
 #### Verifying and communicating the minimal change(s)
 
 [namespace/bin/test-w3org.sh](https://github.com/timrdf/prov-wg/blob/master/namespace/bin/test-w3org.sh) was used during 20130430 to make sure that the files we asked W3C to publish actually got published. It content-negotiates against URIs within http://www.w3.org/ns/ and caches them locally at [namespace/w3c.org](https://github.com/timrdf/prov-wg/tree/master/namespace/w3c.org). The files within [namespace/w3c.org](https://github.com/timrdf/prov-wg/tree/master/namespace/w3c.org) are `diff`'d against those in [namespace](https://github.com/timrdf/prov-wg/tree/master/namespace), which are the files that we point W3C to. 
