@@ -21,7 +21,7 @@ We need to make sure that any changes that we propose are minimal. This is easie
 [namespace/bin/test-w3org.sh](https://github.com/timrdf/prov-wg/blob/master/namespace/bin/test-w3org.sh) was used during 20130430 to make sure that the files we asked to get published actually got published. It's latest run (Jun 2015) has some less-than-desirable results as shown below.
 
 ```
-bash-3.2$ bin/test-w3org.sh 
+bash-3.2$ cd namespace; bin/test-w3org.sh 
 pass: text/turtle          from http://www.w3.org/ns/prov matches releases/prov-20130430/prov.ttl
 pass: application/rdf+xml  from http://www.w3.org/ns/prov matches releases/prov-20130430/prov.owl
 pass: application/xml      from http://www.w3.org/ns/prov matches prov.xsd
