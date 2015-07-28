@@ -109,4 +109,4 @@ We request that W3C publish updated Errata and OWL definitions by emailing Ivan 
 * 2015 Jul 01, [New PROV Errata entry](https://lists.w3.org/Archives/Public/public-prov-comments/2015Jul/0002.html) for [#4](https://github.com/timrdf/prov-wg/issues/4).
 * 2015 Jun 30, [Publish update request for http://www.w3.org/ns/prov-o-inverses](https://lists.w3.org/Archives/Public/public-prov-comments/2015Jun/0015.html) for [#14](https://github.com/timrdf/prov-wg/issues/14), [#16](https://github.com/timrdf/prov-wg/issues/16).
 * 2015 Jun 30, [Publish update request for http://www.w3.org/ns/prov-aq.ttl](https://lists.w3.org/Archives/Public/public-prov-comments/2015Jun/0014.html) for [#9](https://github.com/timrdf/prov-wg/issues/9).
-* 2015 Jun 29, [Publish update request for http://www.w3.org/ns/prov-links](https://lists.w3.org/Archives/Public/public-prov-comments/2015Jun/0011.html).
+* 2015 Jun 29, [Publish update request for http://www.w3.org/ns/prov-links](https://lists.w3.org/Archives/Public/public-prov-comments/2015Jun/0011.html) for [#11](https://github.com/timrdf/prov-wg/issues/11).
