@@ -18,7 +18,11 @@ We need to make sure that any changes that we propose are minimal. This is easie
 
 #### Verifying and communicating the minimal change(s)
 
-[namespace/bin/test-w3org.sh](https://github.com/timrdf/prov-wg/blob/master/namespace/bin/test-w3org.sh) was used during 20130430 to make sure that the files we asked W3C to publish actually got published. It's latest run (Jun 2015) has some less-than-desirable results as shown below.
+[namespace/bin/test-w3org.sh](https://github.com/timrdf/prov-wg/blob/master/namespace/bin/test-w3org.sh) was used during 20130430 to make sure that the files we asked W3C to publish actually got published. It content-negotiates against URIs within http://www.w3.org/ns/ and caches them locally at [namespace/w3c.org](https://github.com/timrdf/prov-wg/tree/master/namespace/w3c.org). The files within [namespace/w3c.org](https://github.com/timrdf/prov-wg/tree/master/namespace/w3c.org) are `diff`'d against those in [namespace](https://github.com/timrdf/prov-wg/tree/master/namespace), which are the files that we point W3C to. 
+
+##### Jun 2015
+
+The Jun 2015 run of test-w3org.sh as some less-than-desirable results as shown below.
 
 ```
 bash-3.2$ cd namespace; bin/test-w3org.sh 
