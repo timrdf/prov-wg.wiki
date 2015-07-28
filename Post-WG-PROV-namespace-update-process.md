@@ -20,6 +20,8 @@ We need to make sure that any changes that we propose are minimal. This is easie
 
 * [prov-o.ttl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-o.ttl) is derived from [prov-o-inverses.owl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-o.owl) ([as per](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-o.ttl.prov)).
 * [prov-o-inverses.owl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-o-inverses.owl) is derived from [prov-o-inverses.ttl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-o-inverses.ttl) ([as per](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-o-inverses.owl.prov)).
+* prov-aq?
+* [prov-dc-directmappings.owl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-dc-directmappings.owl) is derived from [prov-dc-directmappings.ttl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-dc-directmappings.ttl) ([as per](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-dc-directmappings.owl.prov))
 
 
 #### Verifying and communicating the minimal change(s)
