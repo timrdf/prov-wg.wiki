@@ -101,3 +101,7 @@ FAIL: application/rdf+xml  from http://www.w3.org/ns/prov-dc-directmappings does
 pass: text/turtle          from http://www.w3.org/2011/prov/provenance/prov-o matches ../provenance/prov-o.ttl
 pass: application/rdf+xml  from http://www.w3.org/2011/prov/provenance/prov-o matches ../provenance/prov-o.rdf
 ```
+
+### Publish update requests
+
+* [Publish update request for http://www.w3.org/ns/prov-o-inverses](https://lists.w3.org/Archives/Public/public-prov-comments/2015Jun/0015.html) to address [#16](https://github.com/timrdf/prov-wg/issues/16).
