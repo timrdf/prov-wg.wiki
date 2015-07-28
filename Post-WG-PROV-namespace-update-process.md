@@ -22,7 +22,7 @@ We need to make sure that any changes that we propose are minimal. This is easie
 
 ##### Jun 2015
 
-The Jun 2015 run of test-w3org.sh as some less-than-desirable results as shown below.
+The Jun 2015 run of [test-w3org.sh](https://github.com/timrdf/prov-wg/blob/master/namespace/bin/test-w3org.sh) as some less-than-desirable results as shown below.
 
 ```
 bash-3.2$ cd namespace; bin/test-w3org.sh 
