@@ -16,7 +16,7 @@ We need to make sure that any changes that we propose are minimal. This is easie
 * `bin/prov-ns.sh prov-20130312 prov-20130430`
 * `bin/prov-ns.sh prov-20130430 prov-20150701`
 
-#### Which serialization for component {-o,-o-inverses,-aq,-dc,-dc-refinements,-dc-directmappings,-dictionary,-links,} is more authoritative?
+#### Which serialization for component X is more authoritative?
 
 * [prov-o-inverses.owl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-o-inverses.owl) is derived from [prov-o-inverses.ttl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-o-inverses.ttl) (as indicated by [prov-o-inverses.owl.prov](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-o-inverses.owl.prov)).
 
