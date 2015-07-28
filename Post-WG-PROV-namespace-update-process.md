@@ -18,7 +18,7 @@ We need to make sure that any changes that we propose are minimal. This is easie
 
 #### Which serialization for component X is more authoritative?
 
-* [prov-o-inverses.owl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-o-inverses.owl) is derived from [prov-o-inverses.ttl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-o-inverses.ttl) (as indicated by [prov-o-inverses.owl.prov](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-o-inverses.owl.prov)).
+* [prov-o-inverses.owl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-o-inverses.owl) is derived from [prov-o-inverses.ttl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-o-inverses.ttl) ([as per](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-o-inverses.owl.prov)).
 
 
 #### Verifying and communicating the minimal change(s)
