@@ -23,7 +23,7 @@ We need to make sure that any changes that we propose are minimal. This is easie
 * prov-aq?
 * [prov-dc-directmappings.owl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-dc-directmappings.owl) is derived from [prov-dc-directmappings.ttl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-dc-directmappings.ttl) ([as per](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-dc-directmappings.owl.prov))
 * [prov-dc-refinements.owl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-dc-directmappings.owl) is derived from [prov-dc-directmappings.ttl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-dc-refinements.ttl) ([as per](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-dc-refinements.owl.prov))
-
+* prov-dc?
 
 #### Verifying and communicating the minimal change(s)
 
