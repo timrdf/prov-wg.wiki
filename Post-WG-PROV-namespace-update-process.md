@@ -45,3 +45,44 @@ pass: text/turtle          from http://www.w3.org/2011/prov/provenance/prov-o ma
 diff: ../provenance/prov-o.rdf: No such file or directory
 pass: application/rdf+xml  from http://www.w3.org/2011/prov/provenance/prov-o matches ../provenance/prov-o.rdf
 ```
+
+##### 28 Jul 2015
+
+As of 28 Jul 2015, the changes to the PROV-DC components still need to be published at W3C:
+
+```
+bash-3.2$ bin/test-w3org.sh 
+pass: text/html            from http://www.w3.org/2011/prov/errata matches ../errata.html
+
+pass: text/turtle          from http://www.w3.org/ns/prov matches releases/prov-20130430/prov.ttl
+pass: application/rdf+xml  from http://www.w3.org/ns/prov matches releases/prov-20130430/prov.owl
+pass: application/xml      from http://www.w3.org/ns/prov matches prov.xsd
+
+pass: text/turtle          from http://www.w3.org/ns/prov-o matches prov-o.ttl
+pass: application/rdf+xml  from http://www.w3.org/ns/prov-o matches prov-o.owl
+
+pass: text/turtle          from http://www.w3.org/ns/prov-o-inverses matches prov-o-inverses.ttl
+pass: application/rdf+xml  from http://www.w3.org/ns/prov-o-inverses matches prov-o-inverses.owl
+
+pass: text/turtle          from http://www.w3.org/ns/prov-aq matches prov-aq.ttl
+pass: application/rdf+xml  from http://www.w3.org/ns/prov-aq matches prov-aq.owl
+
+pass: text/turtle          from http://www.w3.org/ns/prov-dictionary matches prov-dictionary.ttl
+pass: application/rdf+xml  from http://www.w3.org/ns/prov-dictionary matches prov-dictionary.owl
+
+pass: text/turtle          from http://www.w3.org/ns/prov-links matches prov-links.ttl
+pass: application/rdf+xml  from http://www.w3.org/ns/prov-links matches prov-links.owl
+pass: application/xml      from http://www.w3.org/ns/prov-links matches prov-links.xsd
+
+FAIL: text/turtle          from http://www.w3.org/ns/prov-dc does not match prov-dc.ttl (diff prov-dc.ttl w3c.org/prov-dc.ttl)
+FAIL: application/rdf+xml  from http://www.w3.org/ns/prov-dc does not match prov-dc.owl (diff prov-dc.owl w3c.org/prov-dc.rdf)
+
+FAIL: text/turtle          from http://www.w3.org/ns/prov-dc-refinements does not match prov-dc-refinements.ttl (diff prov-dc-refinements.ttl w3c.org/prov-dc-refinements.ttl)
+FAIL: application/rdf+xml  from http://www.w3.org/ns/prov-dc-refinements does not match prov-dc-refinements.owl (diff prov-dc-refinements.owl w3c.org/prov-dc-refinements.rdf)
+
+FAIL: text/turtle          from http://www.w3.org/ns/prov-dc-directmappings does not match prov-dc-directmappings.ttl (diff prov-dc-directmappings.ttl w3c.org/prov-dc-directmappings.ttl)
+FAIL: application/rdf+xml  from http://www.w3.org/ns/prov-dc-directmappings does not match prov-dc-directmappings.owl (diff prov-dc-directmappings.owl w3c.org/prov-dc-directmappings.rdf)
+
+pass: text/turtle          from http://www.w3.org/2011/prov/provenance/prov-o matches ../provenance/prov-o.ttl
+pass: application/rdf+xml  from http://www.w3.org/2011/prov/provenance/prov-o matches ../provenance/prov-o.rdf
+```
