@@ -104,5 +104,6 @@ pass: application/rdf+xml  from http://www.w3.org/2011/prov/provenance/prov-o ma
 
 ### Publish update requests
 
+* 2015 Jul 01, [New PROV Errata entry](https://lists.w3.org/Archives/Public/public-prov-comments/2015Jul/0002.html) for [https://github.com/timrdf/prov-wg/issues/4].
 * 2015 Jun 30, [Publish update request for http://www.w3.org/ns/prov-o-inverses](https://lists.w3.org/Archives/Public/public-prov-comments/2015Jun/0015.html) for [#16](https://github.com/timrdf/prov-wg/issues/16).
 * 2015 Jun 30, [Publish update request for http://www.w3.org/ns/prov-aq.ttl](https://lists.w3.org/Archives/Public/public-prov-comments/2015Jun/0014.html) for [#9](https://github.com/timrdf/prov-wg/issues/9).
