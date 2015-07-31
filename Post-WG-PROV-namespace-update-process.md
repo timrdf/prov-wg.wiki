@@ -106,7 +106,7 @@ pass: application/rdf+xml  from http://www.w3.org/2011/prov/provenance/prov-o ma
 
 We ask W3C to publish updates to the Errata and the OWL definitions by emailing Ivan and cc'ing [public-prov-comments@w3.org](https://lists.w3.org/Archives/Public/public-prov-comments).
 
-* 2015 Jul 28, [Publish update request for http://www.w3.org/ns/prov-dc[refinements, directmappings]](https://lists.w3.org/Archives/Public/public-prov-comments/2015Jul/0012) for [#15](https://github.com/timrdf/prov-wg/issues/15), [#17](https://github.com/timrdf/prov-wg/issues/17)
+* 2015 Jul 31, [Publish update request for http://www.w3.org/ns/prov-dc[refinements, directmappings]](https://lists.w3.org/Archives/Public/public-prov-comments/2015Jul/0012) for [#15](https://github.com/timrdf/prov-wg/issues/15), [#17](https://github.com/timrdf/prov-wg/issues/17)
 * 2015 Jul 01, [New PROV Errata entry](https://lists.w3.org/Archives/Public/public-prov-comments/2015Jul/0002.html) for [#4](https://github.com/timrdf/prov-wg/issues/4).
 * 2015 Jun 30, [Publish update request for http://www.w3.org/ns/prov-o-inverses](https://lists.w3.org/Archives/Public/public-prov-comments/2015Jun/0015.html) for [#14](https://github.com/timrdf/prov-wg/issues/14), [#16](https://github.com/timrdf/prov-wg/issues/16).
 * 2015 Jun 30, [Publish update request for http://www.w3.org/ns/prov-aq.ttl](https://lists.w3.org/Archives/Public/public-prov-comments/2015Jun/0014.html) for [#9](https://github.com/timrdf/prov-wg/issues/9).
