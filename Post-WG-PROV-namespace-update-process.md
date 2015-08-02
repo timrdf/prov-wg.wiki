@@ -28,7 +28,7 @@ This list shows the prior derivations, and can be used to indicate which seriali
 * [prov-dc-directmappings.owl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-dc-directmappings.owl) is derived from [prov-dc-directmappings.ttl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-dc-directmappings.ttl) ([as per](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-dc-directmappings.owl.prov))
 * [prov-dc-refinements.owl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-dc-directmappings.owl) is derived from [prov-dc-directmappings.ttl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-dc-refinements.ttl) ([as per](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-dc-refinements.owl.prov))
 * prov-dc?
-* [prov-dictionary.owl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-dictionary.ttl) is derived from [prov-dictionary.ttl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-dictionary.owl) ([as per](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-dictionary.ttl.prov))
+* [prov-dictionary.ttl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-dictionary.ttl) is derived from [prov-dictionary.owl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-dictionary.owl) ([as per](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-dictionary.ttl.prov))
 * [prov-links.owl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-dc-directmappings.owl) is derived from [prov-links.ttl](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-dc-refinements.ttl) ([as per](https://github.com/timrdf/prov-wg/blob/master/namespace/prov-links.owl.prov))
 
 #### Verifying and communicating the minimal change(s)
