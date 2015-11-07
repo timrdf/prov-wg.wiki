@@ -2,6 +2,7 @@ This page is a collection of pointers where PROV has been used.
 
 Note that the PROV-WG agreed to list extensions/uses at http://www.w3.org/2001/sw/wiki/PROV.
 
+* **Nov 2015** [PROV-PUB-O](http://orion.tw.rpi.edu/~fulinyun/ontology/prov-pub/), the specialized provenance ontology for research publications by RPI's Linyun Fu and Xiaogang Ma.
 * **Aug 2015** http://datahub.io/dataset/vivo2doi
 * **Jul 2015** Simon Cox' [Ontology for observations and sampling features](http://www.semantic-web-journal.net/content/ontology-observations-and-sampling-features-alignments-existing-models) SWJ
 * **Jun 2015** [Paul Groth's list](http://www.slideshare.net/pgroth/dataintegration-vs-transparency2015)
